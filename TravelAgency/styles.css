@@ -1,0 +1,162 @@
+/* Reponsive CSS 
+Important concepts for responsiveness
+1. Media queries
+*/
+/* Desktop styles */
+/* .container {
+  width: 80%;
+  margin: auto;
+  background-color: blue;
+} */
+
+/* Mobile styles */
+/* @media screen and (max-width: 600px) {
+  .container {
+    width: 100%;
+  }
+} */
+
+/* 2. Flexible width - Avoid giving elements fixed width */
+/* 
+.container {
+  width: 1200px; 
+  background-color: brown;
+} */
+
+/* .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  background-color: brown;
+} */
+/* .box {
+  width: 40px;
+  height: 40px;
+  text-align: centre;
+  border: 2px solid orange;
+  background-color: beige;
+  margin: 4px;
+} */
+/* 3. Flex box - helps the arrange elements depending on the available space */
+/* .container {
+  display: flex;
+  background-color: brown;
+  gap: 20px;
+}
+.box {
+  width: 40px;
+  height: 40px;
+  text-align: centre;
+  border: 2px solid orange;
+  background-color: beige;
+  margin: 4px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+} */
+
+/* 4. CSS Grid  */
+/* .container {
+  display: grid;
+  width: 400px;
+  border: 2px;
+  background-color: green;
+  padding: 12px;
+  grid-template-columns: repeat(6, 2fr);
+  gap: 20px;
+} */
+
+/* p {
+  border: 1px solid black;
+  background-color: goldenrod;
+  text-align: center;
+  padding: 5px;
+  font-weight: bold;
+} */
+
+/* @media (max-width: 600px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 5. Responsive Image */
+/* img {
+  max-width: 100%;
+  height: auto;
+  margin: auto;
+} */
+
+/* Styling for the Travel Agency starts here */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: centre;
+  padding: 20px;
+}
+nav {
+  text-align: centre;
+  gap: 30px;
+}
+nav a {
+  text-decoration: none;
+}
+.hero {
+  text-align: centre;
+  padding: 100px 20px;
+  background: lightblue;
+}
+destinations {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 
+css selector
+CSS font - font family, font size, font weight, font stretch, text-color
+Text formatting - decoration, transformation, spacing, shadow, align etc.
+Background- color, image, repeat, attachement, size, clip, position
+Borders - border, style, width, color radius
+Box Model - dimension, model, sizing, padding, margin, outline, shadow
+*/
+
+.card {
+  background: lightgray;
+  text-align: center;
+  padding: 50px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero {
+    padding: 60px 15px;
+  }
+  .destiniations {
+    grid-template-columns: 1fr;
+  }
+}
+/* CCS Media Query Breakpoint 
+  Extra small
+  @media (max-width: 575.98px) 
+  Small devices (landscape phones, 576px and up)
+  
