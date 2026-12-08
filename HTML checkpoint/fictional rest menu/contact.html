@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Delicious Bites</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html">Delicious Bites</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu &#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#hours">Hours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero small"><h1>Reserve a Table</h1></div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Make a reservation</h2>
+      <p>Fill in the form and we will confirm your booking.</p>
+      <form id="reserveForm" action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Reservation details</legend>
+
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+
+          <label for="time">Time</label>
+          <select id="time" name="time">
+            <option>12:00</option><option>13:00</option><option>18:00</option><option selected>19:00</option><option>20:00</option>
+          </select>
+
+          <label for="guests">Number of guests</label>
+          <input type="number" id="guests" name="guests" min="1" max="12" value="2" required>
+
+          <p class="group-label">Seating</p>
+          <label class="inline"><input type="radio" name="seat" value="indoor" checked> Indoor</label>
+          <label class="inline"><input type="radio" name="seat" value="outdoor"> Outdoor</label>
+
+          <label for="notes">Special requests</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Allergies, celebrations, etc."></textarea>
+
+          <button type="submit" class="btn">Request booking</button>
+          <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="index.html">&larr; Back to the menu</a></p>
+    <p><small>&copy; <span id="year">2026</span> Delicious Bites. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>

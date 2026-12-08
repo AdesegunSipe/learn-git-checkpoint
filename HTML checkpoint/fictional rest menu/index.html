@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Delicious Bites: fresh appetizers, main courses and desserts. View our menu and reserve a table.">
+  <title>Delicious Bites Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header id="home" class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home">Delicious Bites</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu &#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Delicious Bites Menu</h1>
+      <p class="tagline">Fresh ingredients. Honest cooking. Good company.</p>
+      <a class="btn" href="#menu">See the menu</a>
+      <a class="btn btn-outline" href="contact.html">Reserve a table</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <article>
+        <p>Delicious Bites is a family-run restaurant serving seasonal dishes made from fresh, locally sourced ingredients. Come hungry, leave happy.</p>
+        <h3>Why guests love us</h3>
+        <ul>
+          <li>Fresh ingredients delivered daily</li>
+          <li>Vegetarian options on every course</li>
+          <li>Warm, welcoming service</li>
+        </ul>
+      </article>
+      <figure>
+        <video controls width="640" preload="metadata">
+          <source src="media/tour.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+        <figcaption>A quick welcome from our kitchen.</figcaption>
+      </figure>
+      <p><label for="welcome">Or hear a short welcome:</label></p>
+      <audio id="welcome" controls>
+        <source src="media/welcome.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <div class="filters" role="group" aria-label="Filter menu sections">
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="appetizers">Appetizers</button>
+        <button type="button" class="filter" data-filter="mains">Main Courses</button>
+        <button type="button" class="filter" data-filter="desserts">Desserts</button>
+      </div>
+
+      <section class="menu-group" data-category="appetizers" aria-labelledby="h-app">
+        <h3 id="h-app">Appetizers</h3>
+        <ul>
+          <li><strong>Caprese Salad</strong><p>Fresh tomatoes, mozzarella, and basil drizzled with balsamic glaze.</p></li>
+          <li><strong>Crispy Calamari</strong><p>Lightly battered squid rings fried golden and served with spicy marinara dip.</p></li>
+          <li><strong>Garlic Mushroom Bruschetta</strong><p>Toasted sourdough topped with sautéed garlic mushrooms, herbs, and shaved parmesan.</p></li>
+        </ul>
+      </section>
+
+      <section class="menu-group" data-category="mains" aria-labelledby="h-main">
+        <h3 id="h-main">Main Courses</h3>
+        <ul>
+          <li><strong>Grilled Salmon</strong><p>Salmon fillet seasoned and grilled to perfection, served with lemon butter sauce.</p></li>
+          <li><strong>Herb-Roasted Chicken</strong><p>Juicy chicken roasted with rosemary and thyme, served with creamy mashed potatoes.</p></li>
+          <li><strong>Mushroom Risotto</strong><p>Creamy arborio rice slow-cooked with wild mushrooms, white wine, and parmesan.</p></li>
+        </ul>
+      </section>
+
+      <section class="menu-group" data-category="desserts" aria-labelledby="h-des">
+        <h3 id="h-des">Desserts</h3>
+        <ul>
+          <li><strong>Chocolate Fondue</strong><p>Assorted fruits and marshmallows served with rich chocolate fondue.</p></li>
+          <li><strong>Classic Tiramisu</strong><p>Layers of espresso-soaked sponge and mascarpone cream dusted with cocoa.</p></li>
+          <li><strong>Vanilla Bean Cheesecake</strong><p>Smooth baked cheesecake on a buttery biscuit base with fresh berry compote.</p></li>
+        </ul>
+      </section>
+    </section>
+
+    <section id="hours">
+      <h2>Opening Hours</h2>
+      <table>
+        <caption>When to find us</caption>
+        <thead><tr><th scope="col">Day</th><th scope="col">Lunch</th><th scope="col">Dinner</th></tr></thead>
+        <tbody>
+          <tr><td>Monday &ndash; Friday</td><td>12:00 &ndash; 15:00</td><td>18:00 &ndash; 22:00</td></tr>
+          <tr><td>Saturday</td><td>12:00 &ndash; 16:00</td><td>18:00 &ndash; 23:00</td></tr>
+          <tr><td>Sunday</td><td>12:00 &ndash; 16:00</td><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer navigation">
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#hours">Hours</a></li>
+      </ul>
+    </nav>
+    <p><a href="contact.html">Contact us for reservations</a></p>
+    <p><small>&copy; <span id="year">2026</span> Delicious Bites. All rights reserved.</small></p>
+    <p><a href="#home">Back to top &uarr;</a></p>
+  </footer>
+
+</body>
+</html>
