@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Delicious Bites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="page">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html">Delicious Bites</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu &#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#hours">Hours</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero small"><h1 class="hero-title">Reserve a Table</h1></div>
+  </header>
+
+  <main class="main-content">
+    <section class="section section-contact">
+      <h2 class="section-title">Make a reservation</h2>
+      <p class="section-intro">Fill in the form and we will confirm your booking.</p>
+      <form class="reserve-form" id="reserveForm" action="#" method="post" novalidate>
+        <fieldset class="form-box">
+          <legend>Reservation details</legend>
+
+          <label class="form-label" for="name">Full name</label>
+          <input type="text" class="form-input" id="name" name="name" required>
+
+          <label class="form-label" for="email">Email</label>
+          <input type="email" class="form-input" id="email" name="email" required>
+
+          <label class="form-label" for="date">Date</label>
+          <input type="date" class="form-input" id="date" name="date" required>
+
+          <label class="form-label" for="time">Time</label>
+          <select class="form-input" id="time" name="time">
+            <option>12:00</option><option>13:00</option><option>18:00</option><option selected>19:00</option><option>20:00</option>
+          </select>
+
+          <label class="form-label" for="guests">Number of guests</label>
+          <input type="number" class="form-input" id="guests" name="guests" min="1" max="12" value="2" required>
+
+          <p class="group-label">Seating</p>
+          <label class="form-label inline"><input type="radio" name="seat" value="indoor" checked> Indoor</label>
+          <label class="form-label inline"><input type="radio" name="seat" value="outdoor"> Outdoor</label>
+
+          <label class="form-label" for="notes">Special requests</label>
+          <textarea class="form-input" id="notes" name="notes" rows="4" placeholder="Allergies, celebrations, etc."></textarea>
+
+          <button type="submit" class="btn">Request booking</button>
+          <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-cta"><a class="cta-link" href="index.html">&larr; Back to the menu</a></p>
+    <p class="copyright"><small>&copy; <span id="year">2026</span> Delicious Bites. All rights reserved.</small></p>
+  </footer>
+</body>
+</html>
